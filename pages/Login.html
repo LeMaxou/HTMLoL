@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion</title>
+  <style>
+    body {
+      background-color: #0a1428;
+      color: #c8aa6e;
+      text-align: center;
+      font-family: Arial;
+    }
+    form {
+      margin-top: 100px;
+    }
+    input {
+      display: block;
+      margin: 10px auto;
+      padding: 8px;
+    }
+    button {
+      background-color: #c8aa6e;
+      padding: 10px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <form onsubmit="enregistrer()" action="succes.html">
+    <h1>League of Legends</h1>
+    <input type="text" id="pseudo" placeholder="Nom d'invocateur" required>
+    <input type="password" id="mdp" placeholder="Mot de passe" required>
+    <button>Se connecter</button>
+  </form>
+
+  <script>
+    function enregistrer() {
+      localStorage.setItem("pseudo", document.getElementById("pseudo").value);
+      localStorage.setItem("mdp", document.getElementById("mdp").value);
+    }
+  </script>
+
+</body>
+</html>
